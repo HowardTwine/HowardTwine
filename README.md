@@ -13,6 +13,13 @@ Interests: event-driven architecture · messaging protocols (AMQP, MQTT) · agen
 Currently: brushing up on my PostgreSQL skills, building a few mobile apps & experimenting with generative image workflows in ComfyUI.
 
 - 📫 How to reach me: ... [LinkedIn](https://www.linkedin.com/in/howardtwine/)
+- 💬 Keynote at the [2024 RabbitMQ Summit](https://youtu.be/5VEnenCpmR8?si=Zhde22Jemq-PRtQq)
+- VMware blog posts
+  - [Messaging and Streaming for AI](https://blogs.vmware.com/tanzu/messaging-and-streaming-in-the-times-of-ai-threat-or-opportunity/)
+  - [Tanzu RabbitMQ 4.1 release blog](https://blogs.vmware.com/tanzu/better-faster-smarter-whats-new-with-tanzu-rabbitmq-4-1/)
+  - [Tanzu RabbitMQ 4.2 release blog](https://blogs.vmware.com/tanzu/introducing-vmware-tanzu-rabbitmq-4-2/)
+- Old media Industry articles etc.
+  - [Media interoperability with IMF](https://kitplus.com/articles/imf-adoption/1853)
 <!--
 **HowardTwine/HowardTwine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
